@@ -1,0 +1,12 @@
+[package]
+name = "ash-key"
+version = "0.1.0"
+edition = "2021"
+description = "Securely locates and aggressively wipes leaked private keys"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+regex = "1.10"
+walkdir = "2.4"
+lazy_static = "1.4"
+dirs = "5.0"
